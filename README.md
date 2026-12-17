@@ -1,4 +1,4 @@
-
+[![Infrastructure Security](https://github.com/hectorandresladino/laboratorios-Azure/actions/workflows/infrastructure-security.yml/badge.svg?branch=main)](https://github.com/hectorandresladino/laboratorios-Azure/actions/workflows/infrastructure-security.yml)
 # Microsoft Azure | Cloud Engineering Laboratories
 
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)

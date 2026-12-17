@@ -170,3 +170,5 @@ All infrastructure configurations must be reviewed before production deployment.
 ---
 
 **Cloud Engineering | Infrastructure | Security | Automation**
+
+[![Infrastructure Security](https://github.com/hectorandresladino/laboratorios-Azure/actions/workflows/infrastructure-security.yml/badge.svg?branch=main)](https://github.com/hectorandresladino/laboratorios-Azure/actions/workflows/infrastructure-security.yml)
